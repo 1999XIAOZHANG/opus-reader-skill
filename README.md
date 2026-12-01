@@ -27,8 +27,8 @@ OPUS 软件保存的光谱是二进制文件，大模型没法直接看。这个
 ## 快速开始
 
 ```bash
-git clone <仓库地址>
-cd opus-reader
+git clone https://github.com/1999XIAOZHANG/opus-reader-skill.git
+cd opus-reader-skill
 
 # 生成演示数据（全部是程序合成的，不需要联网）
 python opus-reader-skill/scripts/opus_writer.py --demo-dir demo
@@ -51,7 +51,7 @@ cd opus-reader-skill && python tests/test_opus.py
 ## 仓库结构
 
 ```
-opus-reader/
+opus-reader-skill/
 ├── README.md                 # 本文件
 ├── LICENSE
 ├── .gitignore

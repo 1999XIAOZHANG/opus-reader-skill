@@ -20,7 +20,7 @@ Agent 加载之后，可以直接回答"这批光谱文件质量怎么样""哪�
 ## 快速开始
 
 ```bash
-git clone <仓库地址>
+git clone https://github.com/1999XIAOZHANG/opus-reader-skill.git
 cd opus-reader-skill
 
 # 不需要安装依赖。生成演示数据（全部是程序合成的）
